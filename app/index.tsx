@@ -3,7 +3,7 @@ import { Text, View } from "react-native";
 export default function Index() {
   return (
     <View className="flex-1 items-center justify-center">
-      <Text>Hello!</Text>
+      <Text className=" text-dark-200 font-semibold text-2xl">Hello!</Text>
     </View>
   );
 }
